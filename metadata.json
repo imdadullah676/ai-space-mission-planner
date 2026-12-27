@@ -1,0 +1,6 @@
+{
+  "name": "Space Mission Planner",
+  "description": "AI-powered space mission optimization system demonstrating A* Search, Genetic Algorithms, and Constraint Satisfaction Problems with interactive 3D solar system visualization and data science analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
